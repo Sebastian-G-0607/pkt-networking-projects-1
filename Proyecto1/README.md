@@ -143,10 +143,19 @@
 
 | Cantidad | Equipo | Descripción | Costo Unitario Estimado | Subtotal |
 | :---: | :--- | :--- | :---: | :---: |
-| 12 | Cisco 2960-24TT | Switch de acceso de 24 puertos | Q19,110.00 | Q229,320.00 |
-| 5 | Switch-PT | Switch modular equivalente | Q24,180.00 | Q120,900.00 |
-| 10 | PT-SWITCH-NM-1FFE | Módulo de fibra óptica FastEthernet | Q2,223.00 | Q22,230.00 |
-| 4 | Bobina UTP Cat6 | Cableado estructurado horizontal | Q1,482.00 | Q5,928.00 |
-| 2 | Bobina Fibra OM3 | Enlaces de interconexión entre edificios | Q3,510.00 | Q7,020.00 |
-| 500 | Conectores RJ-45 | Conectores para terminales de red | Q1.17 | Q585.00 |
-| **TOTAL** | | | | **Q385,983.00** |
+| 9 | Cisco 2960-24TT | Switch de acceso de 24 puertos | Q1,450.00 | Q13,050.00 |
+| 8 | Switch-PT | Switch modular equivalente | Q1,350.00 | Q10,800.00 |
+| 10 | PT-SWITCH-NM-1FFE | Módulo de fibra óptica FastEthernet | Q425.00 | Q4,250.00 |
+| 4 | Bobina UTP Cat6 | Cableado estructurado horizontal | Q460.00 | Q1,840.00 |
+| 2 | Bobina Fibra OM3 | Enlaces de interconexión entre edificios | Q7,500.00 | Q15,000.00 |
+| 5 | Conectores RJ-45 | Bolsas de 100 unidades Cat6 | Q125.00 | Q625.00 |
+| **TOTAL** | | | | **Q45,565.00** |
+
+### 6.1 Justificación del Presupuesto
+
+*   **Cisco 2960-24TT (9 unidades):** Se eligieron como switches de acceso para proporcionar conectividad directa a los dispositivos finales en las diferentes áreas. Sus 24 puertos permiten el manejo individual de los dominios de colisión por puerto para cada VLAN (ADMIN, DOCENTES, BIBLIOTECA, LABORATORIO, VISITANTE).
+*   **Switch-PT (8 unidades):** Estos switches modulares actúan como equipos de distribución. Permiten agregar interfaces especializadas como módulos de fibra para establecer las troncales principales e implementar configuraciones VTP y árboles de expansión (STP).
+*   **PT-SWITCH-NM-1FFE (10 módulos):** Módulos FastEthernet de fibra óptica, los cuales se instalan en los Switch-PT para interconectar los diversos edificios. Son críticos para los EtherChannels (LACP) troncales donde la distancia supera los límites del cobre convencional.
+*   **Bobina UTP Cat6 (4 bobinas):** Se emplea para el cableado horizontal que llega directo a los dispositivos terminales en todos los edificios. También es idóneo para enlaces intra-edificio (como los port-channels utilizando PAgP) a distancias cortas.
+*   **Bobina Fibra OM3 (2 bobinas):** Fibra multimodo fundamental para constituir los enlaces principales (backbone) entre edificios distantes del campus. Esta tecnología evita interferencias electromagnéticas externas y permite un alto rendimiento en la transmisión de datos.
+*   **Conectores RJ-45 (5 bolsas):** Indispensables para armar los diferentes patch cords y finalizar el cableado horizontal de Cat6 en rosetas y paneles de interconexión.
