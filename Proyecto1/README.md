@@ -103,25 +103,49 @@
 ### 4.1 Tabla de IPs Asignadas por Dispositivo
 | Dispositivo | VLAN | Dirección IP | Máscara |
 | :--- | :---: | :--- | :--- |
-| PC-Admin2 | ADMIN | 192.168.14.10 | 255.255.255.0 |
-| Laptop-Docencia2 | DOCENTES | 192.168.24.20 | 255.255.255.0 |
-| PC-Biblioteca1 | BIBLIOTECA | 192.168.34.30 | 255.255.255.0 |
-| PC-Laboratorio2 | LABORATORIO | 192.168.44.40 | 255.255.255.0 |
-| PC-Visitante1 | VISITANTE | 192.168.54.50 | 255.255.255.0 |
+| Admin1 | ADMIN | 192.168.14.1 | 255.255.255.0 |
+| Admin2 | ADMIN | 192.168.14.2 | 255.255.255.0 |
+| Admin3 | ADMIN | 192.168.14.3 | 255.255.255.0 |
+| Admin4 | ADMIN | 192.168.14.4 | 255.255.255.0 |
+| Admin5 | ADMIN | 192.168.14.5 | 255.255.255.0 |
+| Docencia1 | DOCENTES | 192.168.24.1 | 255.255.255.0 |
+| Docencia2 | DOCENTES | 192.168.24.2 | 255.255.255.0 |
+| Docencia3 | DOCENTES | 192.168.24.3 | 255.255.255.0 |
+| Docencia4 | DOCENTES | 192.168.24.4 | 255.255.255.0 |
+| Docencia5 | DOCENTES | 192.168.24.5 | 255.255.255.0 |
+| Docencia6 | DOCENTES | 192.168.24.6 | 255.255.255.0 |
+| Docencia7 | DOCENTES | 192.168.24.7 | 255.255.255.0 |
+| Docencia8 | DOCENTES | 192.168.24.8 | 255.255.255.0 |
+| Docencia9 | DOCENTES | 192.168.24.9 | 255.255.255.0 |
+| Docencia10 | DOCENTES | 192.168.24.10 | 255.255.255.0 |
+| Biblioteca1 | BIBLIOTECA | 192.168.34.1 | 255.255.255.0 |
+| Biblioteca2 | BIBLIOTECA | 192.168.34.2 | 255.255.255.0 |
+| Biblioteca3 | BIBLIOTECA | 192.168.34.3 | 255.255.255.0 |
+| Biblioteca4 | BIBLIOTECA | 192.168.34.4 | 255.255.255.0 |
+| Biblioteca5 | BIBLIOTECA | 192.168.34.5 | 255.255.255.0 |
+| Biblioteca6 | BIBLIOTECA | 192.168.34.6 | 255.255.255.0 |
+| Biblioteca7 | BIBLIOTECA | 192.168.34.7 | 255.255.255.0 |
+| Laboratorio1 | LABORATORIO | 192.168.44.1 | 255.255.255.0 |
+| Laboratorio2 | LABORATORIO | 192.168.44.2 | 255.255.255.0 |
+| Laboratorio3 | LABORATORIO | 192.168.44.3 | 255.255.255.0 |
+| Laboratorio4 | LABORATORIO | 192.168.44.4 | 255.255.255.0 |
+| Visitante1 | VISITANTE | 192.168.54.1 | 255.255.255.0 |
+| Visitante2 | VISITANTE | 192.168.54.2 | 255.255.255.0 |
+| Visitante3 | VISITANTE | 192.168.54.3 | 255.255.255.0 |
 
 ### 4.2 Pruebas de Ping (10 en Total)
 | Origen | Destino | VLAN Origen | VLAN Destino | Resultado | Evidencia |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| Admin2 | Admin1 | 14 | 14 | **Exitoso** | ![Ping 1](img/13.png) |
-| Admin2 | Docencia2 | 14 | 24 | **Fallido** (No routing) | ![Ping 2](img/14.png) |
-| Docencia2 | Docencia6 | 24 | 24 | **Exitoso** | ![Ping 3](img/15.png) |
-| Docencia2 | Admin2 | 24 | 14 | **Fallido** (No routing) | ![Ping 4](img/16.png) |
-| Biblioteca1 | Biblioteca6 | 34 | 34 | **Exitoso** | ![Ping 5](img/17.png) |
-| Biblioteca1 | Laboratorio2 | 34 | 44 | **Fallido** (No routing) | ![Ping 6](img/18.png) |
+| Admin4 | Admin5 | 14 | 14 | **Exitoso** | ![Ping 1](img/13.png) |
+| Admin1 | Docencia6 | 14 | 24 | **Fallido** (No routing) | ![Ping 2](img/14.png) |
+| Docencia7 | Docencia8 | 24 | 24 | **Exitoso** | ![Ping 3](img/15.png) |
+| Docencia3 | Admin2 | 24 | 14 | **Fallido** (No routing) | ![Ping 4](img/16.png) |
+| Biblioteca5 | Biblioteca3 | 34 | 34 | **Exitoso** | ![Ping 5](img/17.png) |
+| Biblioteca7 | Laboratorio3 | 34 | 44 | **Fallido** (No routing) | ![Ping 6](img/18.png) |
 | Laboratorio2 | Laboratorio4 | 44 | 44 | **Exitoso** | ![Ping 7](img/19.png) |
-| Laboratorio2 | Biblioteca1 | 44 | 34 | **Fallido** (No routing) | ![Ping 8](img/20.png) |
-| Visitante1 | Visitante2 | 54 | 54 | **Exitoso** | ![Ping 9](img/21.png) |
-| Visitante1 | Docencia2 | 54 | 24 | **Fallido** (No routing) | ![Ping 10](img/22.png) |
+| Laboratorio2 | Docencia3 | 44 | 24 | **Fallido** (No routing) | ![Ping 8](img/20.png) |
+| Visitante3 | Visitante2 | 54 | 54 | **Exitoso** | ![Ping 9](img/21.png) |
+| Visitante1 | Admin4 | 54 | 14 | **Fallido** (No routing) | ![Ping 10](img/22.png) |
 
 ---
 
